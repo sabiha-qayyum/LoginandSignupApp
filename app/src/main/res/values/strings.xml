@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">LoginAndSignupActivity</string>
+    <string name="email">Email Address</string>
+    <string name="name">fname</string>
+    <string name="lname">lname</string>
+    <string name="password">password</string>
+    <string name="confirmpassword"> Confirm password</string>
+    <string name="OpenDrawer">Open navigation Drawer</string>
+    <string name="CloseDrawer">Close navigation Drawer</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_home_fragment">Hello home fragment</string>
+    <string name="hello_message_fragment">Hello home fragment</string>
+    <string name="hello_sync_fragment">Hello sync fragment</string>
+    <string name="hello_trash_fragment">Hello trash fragment</string>
+    <string name="hello_setting_fragment">Hello setting fragment</string>
+    <string name="hello_logout_fragment">Hello logout fragment</string>
+    <string name="hello_send_fragment">Hello send fragment</string>
+    <string name="hello_share_fragment">Hello share fragment</string>
+
+
+</resources>

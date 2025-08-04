@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#ffffff</color>
+    <color name="purple">#9478C5</color>
+    <color name="green">#73B175</color>
+    <color name="gray">#C5F8F3</color>
+    <color name="pink">#AD778A</color>
+    <color name="rust">#D76B64</color>
+    <color name="blue">#7A89DE</color>
+    <color name="yellow">#A29B5A</color>
+
+
+
+</resources>

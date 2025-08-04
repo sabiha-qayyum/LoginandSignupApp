@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "867154277278",
+    "project_id": "loginandsignupactivity-2bbfa",
+    "storage_bucket": "loginandsignupactivity-2bbfa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:867154277278:android:e93e7301751dbc6980dc8f",
+        "android_client_info": {
+          "package_name": "com.saiqa.bsse51f23s043.loginandsignupactivity"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0yAh5P7-CiuwmDasTxjYeEaCGsXuYt6k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
